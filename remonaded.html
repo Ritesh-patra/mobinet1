@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recommended Phones - Best Deals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#dc2626',
+                        secondary: '#991b1b',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+              @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #3b82f6 0%, #06b6d4 50%, #1e40af 100%);
+        }
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+        .warranty-badge {
+            background: linear-gradient(45deg, #10b981, #059669);
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+        <nav id="navbar" class=" w-full z-50 transition-all duration-300 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 id="nav-title" class="text-2xl font-bold text-white flex items-center gap-2">
+                            <!-- <i class="fas fa-mobile-alt mr-2 text-electric-blue"></i> -->
+                            <img src="./images/brands/logo.png" alt="Mobinet Logo" class="h-16 w-auto">
+                        </h1>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+  
+    </nav>
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-primary to-secondary text-white py-8 shadow-lg">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-center gap-3 mb-2">
+                <i data-lucide="smartphone" class="w-8 h-8"></i>
+                <h1 class="text-4xl font-bold">Recommended Phones</h1>
+            </div>
+            <p class="text-center text-red-100 text-lg">Find Your Perfect Smartphone</p>
+        </div>
+    </header>
+
+    <!-- Search & Filter Section -->
+    <section class="container mx-auto px-4 py-6">
+        <div class="bg-white rounded-lg shadow-md p-4 sm:p-6 mb-6">
+            <!-- Header -->
+            <div class="flex items-center gap-2 mb-4">
+                <i data-lucide="search" class="w-5 h-5 text-gray-600"></i>
+                <h2 class="text-lg sm:text-xl font-semibold text-gray-800">Search & Filter</h2>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="relative mb-4">
+                <i data-lucide="search"
+                    class="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400"></i>
+                <input type="text" id="searchInput" placeholder="Search phones by name or brand..."
+                    class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg text-sm sm:text-base focus:ring-2 focus:ring-primary focus:border-transparent"
+                    oninput="searchPhones()">
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap gap-2 sm:gap-3">
+                <!-- Example Button (All) -->
+                <button onclick="filterPhones('all')"
+                    class="filter-btn bg-primary text-white px-3 sm:px-4 py-1.5 sm:py-2 text-sm rounded-md hover:bg-secondary transition-colors flex items-center gap-1.5">
+                    <i data-lucide="grid-3x3" class="w-4 h-4"></i>
+                    All Brands
+                </button>
+
+                <!-- Brand Buttons (Repeat) -->
+                <button onclick="filterPhones('oppo')"
+                    class="filter-btn bg-gray-200 text-gray-700 px-3 py-1.5 text-sm rounded-md hover:bg-primary hover:text-white transition-colors flex items-center gap-1.5">
+                    <i data-lucide="smartphone" class="w-4 h-4"></i> Oppo
+                </button>
+
+                <!-- Repeat for each brand -->
+                <button onclick="filterPhones('vivo')"
+                    class="filter-btn bg-gray-200 text-gray-700 px-3 py-1.5 text-sm rounded-md hover:bg-primary hover:text-white transition-colors flex items-center gap-1.5">
+                    <i data-lucide="smartphone" class="w-4 h-4"></i> Vivo
+                </button>
+
+                <button onclick="filterPhones('realme')"
+                    class="filter-btn bg-gray-200 text-gray-700 px-3 py-1.5 text-sm rounded-md hover:bg-primary hover:text-white transition-colors flex items-center gap-1.5">
+                    <i data-lucide="smartphone" class="w-4 h-4"></i> Realme
+                </button>
+
+                <button onclick="filterPhones('nothing')"
+                    class="filter-btn bg-gray-200 text-gray-700 px-3 py-1.5 text-sm rounded-md hover:bg-primary hover:text-white transition-colors flex items-center gap-1.5">
+                    <i data-lucide="smartphone" class="w-4 h-4"></i> Nothing
+                </button>
+
+                <button onclick="filterPhones('samsung')"
+                    class="filter-btn bg-gray-200 text-gray-700 px-3 py-1.5 text-sm rounded-md hover:bg-primary hover:text-white transition-colors flex items-center gap-1.5">
+                    <i data-lucide="smartphone" class="w-4 h-4"></i> Samsung
+                </button>
+
+                <button onclick="filterPhones('motorola')"
+                    class="filter-btn bg-gray-200 text-gray-700 px-3 py-1.5 text-sm rounded-md hover:bg-primary hover:text-white transition-colors flex items-center gap-1.5">
+                    <i data-lucide="smartphone" class="w-4 h-4"></i> Motorola
+                </button>
+
+                <button onclick="filterPhones('mi')"
+                    class="filter-btn bg-gray-200 text-gray-700 px-3 py-1.5 text-sm rounded-md hover:bg-primary hover:text-white transition-colors flex items-center gap-1.5">
+                    <i data-lucide="smartphone" class="w-4 h-4"></i> Mi
+                </button>
+
+                <button onclick="filterPhones('oneplus')"
+                    class="filter-btn bg-gray-200 text-gray-700 px-3 py-1.5 text-sm rounded-md hover:bg-primary hover:text-white transition-colors flex items-center gap-1.5">
+                    <i data-lucide="smartphone" class="w-4 h-4"></i> OnePlus
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Phone Cards -->
+    <section class="container mx-auto px-4 pb-8">
+        <div id="phoneGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            <!-- Phone cards will be generated by JavaScript -->
+        </div>
+
+        <!-- No Results Message -->
+        <div id="noResults" class="hidden text-center py-12">
+            <i data-lucide="search-x" class="w-16 h-16 text-gray-400 mx-auto mb-4"></i>
+            <h3 class="text-xl font-semibold text-gray-600 mb-2">No phones found</h3>
+            <p class="text-gray-500">Try adjusting your search or filter criteria</p>
+        </div>
+    </section>
+
+    <!-- Price Modal -->
+    <div id="priceModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="bg-white rounded-lg p-6 max-w-md mx-4 relative">
+            <button onclick="closePriceModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <div class="flex items-center gap-3 mb-4">
+                <i data-lucide="indian-rupee" class="w-6 h-6 text-primary"></i>
+                <h3 class="text-xl font-bold text-gray-800">Phone Price</h3>
+            </div>
+            <div id="priceContent" class="mb-4"></div>
+            <button onclick="closePriceModal()"
+                class="w-full bg-primary text-white px-4 py-2 rounded-lg hover:bg-secondary transition-colors flex items-center justify-center gap-2">
+                <i data-lucide="x" class="w-4 h-4"></i>
+                Close
+            </button>
+        </div>
+    </div>
+
+    <!-- Call Modal -->
+    <div id="callModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="bg-white rounded-lg p-6 max-w-md mx-4 relative">
+            <button onclick="closeCallModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <div class="flex items-center gap-3 mb-4">
+                <i data-lucide="phone-call" class="w-6 h-6 text-green-600"></i>
+                <h3 class="text-xl font-bold text-gray-800">Contact Information</h3>
+            </div>
+            <div id="callContent" class="mb-4"></div>
+            <div class="flex gap-3">
+                <button onclick="closeCallModal()"
+                    class="flex-1 bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition-colors flex items-center justify-center gap-2">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                    Close
+                </button>
+                <button onclick="initiateCall()"
+                    class="flex-1 bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors flex items-center justify-center gap-2">
+                    <i data-lucide="phone" class="w-4 h-4"></i>
+                    Call Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const phones = [
+            // Oppo
+            {
+                brand: 'oppo',
+                name: 'Oppo A5X 4G',
+                image: './mobile-images/oppo A5x5g.png',
+                storage: '128GB',
+                ram: '6GB',
+                camera: '50MP + 2MP',
+                frontCamera: '8MP',
+                battery: '5000mAh',
+                display: '6.56" HD+',
+            },
+            {
+                brand: 'oppo',
+                name: 'Oppo A5x 5G',
+                image: './mobile-images/oppo A5.png',
+                storage: '128GB',
+                ram: '8GB',
+                camera: '50MP + 2MP',
+                frontCamera: '16MP',
+                battery: '5000mAh',
+                display: '6.56" HD+',
+            },
+            {
+                brand: 'oppo',
+                name: 'Oppo A5',
+                image: './mobile-images/oppo A5.png',
+                storage: '64GB',
+                ram: '4GB',
+                camera: '13MP + 2MP',
+                frontCamera: '8MP',
+                battery: '4230mAh',
+                display: '6.2" HD+',
+            },
+            {
+                brand: 'oppo',
+                name: 'Oppo A5 Pro',
+                image: './mobile-images/oppo a5 pro.png',
+                storage: '256GB',
+                ram: '8GB',
+                camera: '64MP + 8MP + 2MP',
+                frontCamera: '32MP',
+                battery: '4400mAh',
+                display: '6.4" AMOLED',
+            },
+            // Vivo
+            {
+                brand: 'vivo',
+                name: 'Vivo Y19',
+                image: './mobile-images/vivo y19.png',
+                storage: '128GB',
+                ram: '4GB',
+                camera: '16MP + 8MP + 2MP',
+                frontCamera: '16MP',
+                battery: '5000mAh',
+                display: '6.53" HD+',
+            },
+            {
+                brand: 'vivo',
+                name: 'Vivo Y29',
+                image: './mobile-images/vivo y29.png',
+                storage: '128GB',
+                ram: '6GB',
+                camera: '50MP + 2MP',
+                frontCamera: '8MP',
+                battery: '5000mAh',
+                display: '6.68" HD+',
+            },
+            {
+                brand: 'vivo',
+                name: 'Vivo Y39',
+                image: './mobile-images/vivo y39.png',
+                storage: '256GB',
+                ram: '8GB',
+                camera: '50MP + 0.08MP',
+                frontCamera: '32MP',
+                battery: '5500mAh',
+                display: '6.68" HD+',
+            },
+            {
+                brand: 'vivo',
+                name: 'Vivo Y300',
+                image: './mobile-images/vivo y300.png',
+                storage: '128GB',
+                ram: '8GB',
+                camera: '50MP + 2MP',
+                frontCamera: '32MP',
+                battery: '5000mAh',
+                display: '6.67" AMOLED',
+            },
+            // Realme
+            {
+                brand: 'realme',
+                name: 'Realme C71',
+                image: './mobile-images/realme c71.png',
+                storage: '128GB',
+                ram: '6GB',
+                camera: '50MP + 0.08MP',
+                frontCamera: '8MP',
+                battery: '5000mAh',
+                display: '6.67" HD+',
+            },
+            {
+                brand: 'realme',
+                name: 'Realme C73',
+                image: './mobile-images/realme c73.png',
+                storage: '128GB',
+                ram: '6GB',
+                camera: '50MP + 0.3MP',
+                frontCamera: '8MP',
+                battery: '5000mAh',
+                display: '6.75" HD+',
+            },
+            {
+                brand: 'realme',
+                name: 'Realme C75',
+                image: './mobile-images/realme c75.png',
+                storage: '128GB',
+                ram: '6GB',
+                camera: '50MP + 2MP',
+                frontCamera: '8MP',
+                battery: '6000mAh',
+                display: '6.72" HD+',
+            },
+            {
+                brand: 'realme',
+                name: 'Realme 14T',
+                image: './mobile-images/realme 14t.png',
+                storage: '128GB',
+                ram: '6GB',
+                camera: '50MP + 2MP',
+                frontCamera: '8MP',
+                battery: '6000mAh',
+                display: '6.67" HD+',
+            },
+
+            // Nothing
+            {
+                brand: 'nothing',
+                name: 'Nothing CMF 2 Pro',
+                image: './mobile-images/nothing cmf.png',
+                storage: '256GB',
+                ram: '8GB',
+                camera: '50MP + 50MP',
+                frontCamera: '32MP',
+                battery: '5000mAh',
+                display: '6.7" AMOLED',
+            },
+            {
+                brand: 'nothing',
+                name: 'Nothing 3A',
+                image: './mobile-images/nothing 3a.png',
+                storage: '128GB',
+                ram: '8GB',
+                camera: '50MP + 50MP + 2MP',
+                frontCamera: '32MP',
+                battery: '5000mAh',
+                display: '6.56" OLED',
+            },
+            {
+                brand: 'nothing',
+                name: 'Nothing 3A Pro',
+                image: './mobile-images/nothing 3a pro.png',
+                storage: '256GB',
+                ram: '12GB',
+                camera: '50MP + 50MP + 2MP',
+                frontCamera: '32MP',
+                battery: '5000mAh',
+                display: '6.56" OLED',
+            },
+            // Samsung
+            {
+                brand: 'samsung',
+                name: 'Samsung A06',
+                image: './mobile-images/sumsung a06.png',
+                storage: '64GB',
+                ram: '4GB',
+                camera: '50MP + 2MP',
+                frontCamera: '8MP',
+                battery: '5000mAh',
+                display: '6.7" HD+',
+            },
+            {
+                brand: 'samsung',
+                image: './mobile-images/sumsung a16.png',
+                name: 'Samsung A16',
+                storage: '128GB',
+                ram: '6GB',
+                camera: '50MP + 5MP + 2MP',
+                frontCamera: '13MP',
+                battery: '5000mAh',
+                display: '6.7" Super AMOLED',
+            },
+            {
+                brand: 'samsung',
+                name: 'Samsung A26',
+                image: './mobile-images/sumsung a26.png',
+                storage: '128GB',
+                ram: '6GB',
+                camera: '50MP + 12MP + 5MP',
+                frontCamera: '13MP',
+                battery: '5000mAh',
+                display: '6.5" Super AMOLED',
+            },
+            {
+                brand: 'samsung',
+                name: 'Samsung F16',
+                image: './mobile-images/sumsung f16.png',
+                storage: '128GB',
+                ram: '8GB',
+                camera: '50MP + 5MP + 2MP',
+                frontCamera: '13MP',
+                battery: '5000mAh',
+                display: '6.7" Super AMOLED',
+            },
+            // Motorola
+            {
+                brand: 'motorola',
+                name: 'Motorola G35',
+                image: './mobile-images/motrola g35.png',
+                storage: '128GB',
+                ram: '4GB',
+                camera: '50MP + 8MP',
+                frontCamera: '16MP',
+                battery: '5000mAh',
+                display: '6.72" HD+',
+            },
+            {
+                brand: 'motorola',
+                name: 'Motorola G45',
+                image: './mobile-images/motrola g45.png',
+                storage: '128GB',
+                ram: '8GB',
+                camera: '50MP + 2MP',
+                frontCamera: '16MP',
+                battery: '5000mAh',
+                display: '6.5" HD+',
+            },
+            {
+                brand: 'motorola',
+                name: 'Motorola G96',
+                image: './mobile-images/motrola g96.png',
+                storage: '128GB',
+                ram: '8GB',
+                camera: '108MP + 8MP + 2MP',
+                frontCamera: '16MP',
+                battery: '5000mAh',
+                display: '6.6" AMOLED',
+            },
+            {
+                brand: 'motorola',
+                name: 'Motorola Edge 50 Fusion',
+                image: './mobile-images/motrola edge.png',
+                storage: '256GB',
+                ram: '12GB',
+                camera: '50MP + 13MP',
+                frontCamera: '32MP',
+                battery: '5000mAh',
+                display: '6.7" pOLED',
+            },
+            // Mi
+            {
+                brand: 'mi',
+                name: 'Mi 14C',
+                image: './mobile-images/mi 14c.png',
+                storage: '128GB',
+                ram: '6GB',
+                camera: '50MP + 2MP',
+                frontCamera: '13MP',
+                battery: '5000mAh',
+                display: '6.88" HD+',
+            },
+            {
+                brand: 'mi',
+                name: 'Mi Note 14',
+                image: './mobile-images/mi note 14.png',
+                storage: '128GB',
+                ram: '6GB',
+                camera: '108MP + 8MP + 2MP',
+                frontCamera: '16MP',
+                battery: '5000mAh',
+                display: '6.67" AMOLED',
+            },
+            {
+                brand: 'mi',
+                name: 'Mi Note 14 Pro',
+                image: './mobile-images/mi note 14pro.png',
+                storage: '256GB',
+                ram: '8GB',
+                camera: '200MP + 8MP + 2MP',
+                frontCamera: '20MP',
+                battery: '5100mAh',
+                display: '6.67" AMOLED',
+            },
+            {
+                brand: 'mi',
+                name: 'Mi Note 14 Pro+',
+                image: './mobile-images/mi note 14+.png',
+                storage: '256GB',
+                ram: '12GB',
+                camera: '200MP + 8MP + 2MP',
+                frontCamera: '20MP',
+                battery: '5110mAh',
+                display: '6.67" AMOLED',
+            },
+            // OnePlus
+            {
+                brand: 'oneplus',
+                name: 'OnePlus Nord CE 5',
+                image: './mobile-images/oneplus nord ce5.png',
+                storage: '128GB',
+                ram: '8GB',
+                camera: '64MP + 8MP + 2MP',
+                frontCamera: '16MP',
+                battery: '4500mAh',
+                display: '6.43" AMOLED',
+            },
+            {
+                brand: 'oneplus',
+                name: 'OnePlus Nord CE 5 Lite',
+                image: './mobile-images/oneplus lite.png',
+                storage: '128GB',
+                ram: '6GB',
+                camera: '64MP + 8MP + 2MP',
+                frontCamera: '16MP',
+                battery: '5000mAh',
+                display: '6.59" LCD',
+            },
+            {
+                brand: 'oneplus',
+                name: 'OnePlus 13R',
+                image: './mobile-images/oneplus 13R.png',
+                storage: '256GB',
+                ram: '12GB',
+                camera: '50MP + 8MP + 2MP',
+                frontCamera: '16MP',
+                battery: '6000mAh',
+                display: '6.78" LTPO AMOLED',
+            }
+        ];
+
+        let currentPhones = [...phones];
+        let currentPhone = null;
+
+        function createPhoneCard(phone) {
+            return `
+                <div class="phone-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1" data-brand="${phone.brand}">
+                    <div class="relative">
+                        <img src="${phone.image}" alt="${phone.name}" class="w-full h-48 object-contain">
+                        <div class="absolute top-3 right-3 bg-primary text-white px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wide">
+                            ${phone.brand}
+                        </div>
+                        <div class="absolute bottom-3 left-3 bg-black bg-opacity-70 text-white px-2 py-1 rounded-md text-xs">
+                            <i data-lucide="star" class="w-3 h-3 inline mr-1"></i>
+                            4.${Math.floor(Math.random() * 5) + 1}
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-gray-800 mb-3 line-clamp-2">${phone.name}</h3>
+                        <div class="space-y-2 text-sm text-gray-600 mb-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="monitor" class="w-4 h-4 text-primary"></i>
+                                    <span>Display</span>
+                                </div>
+                                <span class="font-medium">${phone.display}</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="hard-drive" class="w-4 h-4 text-primary"></i>
+                                    <span>Storage</span>
+                                </div>
+                                <span class="font-medium">${phone.storage}</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="cpu" class="w-4 h-4 text-primary"></i>
+                                    <span>RAM</span>
+                                </div>
+                                <span class="font-medium">${phone.ram}</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="camera" class="w-4 h-4 text-primary"></i>
+                                    <span>Camera</span>
+                                </div>
+                                <span class="font-medium">${phone.camera}</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="user" class="w-4 h-4 text-primary"></i>
+                                    <span>Front</span>
+                                </div>
+                                <span class="font-medium">${phone.frontCamera}</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="battery" class="w-4 h-4 text-primary"></i>
+                                    <span>Battery</span>
+                                </div>
+                                <span class="font-medium">${phone.battery}</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <button  class="flex-1 bg-primary text-white py-2.5 px-4 rounded-lg hover:bg-secondary transition-colors font-semibold flex items-center justify-center gap-2">
+                                <i data-lucide="indian-rupee" class="w-4 h-4"></i>
+                                Price
+                            </button>
+                         <a href="tel:9937075803" class="flex-1 bg-green-600 text-white py-2.5 px-4 rounded-lg hover:bg-green-700 transition-colors font-semibold flex items-center justify-center gap-2">
+    <i data-lucide="phone" class="w-4 h-4"></i>
+    Call Now
+</a>
+
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderPhones(phonesToRender = currentPhones) {
+            const phoneGrid = document.getElementById('phoneGrid');
+            const noResults = document.getElementById('noResults');
+
+            if (phonesToRender.length === 0) {
+                phoneGrid.innerHTML = '';
+                noResults.classList.remove('hidden');
+            } else {
+                phoneGrid.innerHTML = phonesToRender.map(createPhoneCard).join('');
+                noResults.classList.add('hidden');
+                // Re-initialize Lucide icons
+                lucide.createIcons();
+            }
+        }
+
+        function searchPhones() {
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+            const filteredPhones = currentPhones.filter(phone =>
+                phone.name.toLowerCase().includes(searchTerm) ||
+                phone.brand.toLowerCase().includes(searchTerm)
+            );
+            renderPhones(filteredPhones);
+        }
+
+        function filterPhones(brand) {
+            // Update active filter button
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-primary', 'text-white');
+                btn.classList.add('bg-gray-200', 'text-gray-700');
+            });
+            event.target.classList.remove('bg-gray-200', 'text-gray-700');
+            event.target.classList.add('bg-primary', 'text-white');
+
+            // Filter phones
+            if (brand === 'all') {
+                currentPhones = [...phones];
+            } else {
+                currentPhones = phones.filter(phone => phone.brand === brand);
+            }
+
+            // Clear search
+            document.getElementById('searchInput').value = '';
+            renderPhones(currentPhones);
+        }
+
+        function sortPhones(criteria) {
+            // Update active sort button
+            document.querySelectorAll('.sort-btn').forEach(btn => {
+                btn.classList.remove('bg-primary', 'text-white');
+                btn.classList.add('bg-gray-100', 'text-gray-700');
+            });
+            event.target.classList.remove('bg-gray-100', 'text-gray-700');
+            event.target.classList.add('bg-primary', 'text-white');
+
+            let sortedPhones = [...currentPhones];
+
+            switch (criteria) {
+                case 'price':
+                    sortedPhones.sort((a, b) => a.priceValue - b.priceValue);
+                    break;
+                case 'name':
+                    sortedPhones.sort((a, b) => a.name.localeCompare(b.name));
+                    break;
+                case 'camera':
+                    sortedPhones.sort((a, b) => {
+                        const aCameraMP = parseInt(a.camera.split('MP')[0]);
+                        const bCameraMP = parseInt(b.camera.split('MP')[0]);
+                        return bCameraMP - aCameraMP;
+                    });
+                    break;
+                case 'battery':
+                    sortedPhones.sort((a, b) => {
+                        const aBattery = parseInt(a.battery.replace('mAh', ''));
+                        const bBattery = parseInt(b.battery.replace('mAh', ''));
+                        return bBattery - aBattery;
+                    });
+                    break;
+            }
+
+            renderPhones(sortedPhones);
+        }
+
+        function showPrice(phoneName, price, priceValue) {
+            const modal = document.getElementById('priceModal');
+            const content = document.getElementById('priceContent');
+            const emiAmount = Math.ceil(priceValue / 12);
+
+            content.innerHTML = `
+                <div class="text-center">
+                    <h4 class="text-lg font-semibold text-gray-800 mb-3">${phoneName}</h4>
+                    <div class="text-4xl font-bold text-primary mb-3">${price}</div>
+                    <div class="grid grid-cols-2 gap-4 mb-4">
+                        <div class="bg-green-50 p-3 rounded-lg">
+                            <div class="flex items-center justify-center gap-2 mb-1">
+                                <i data-lucide="credit-card" class="w-4 h-4 text-green-600"></i>
+                                <span class="text-sm font-medium text-green-800">EMI</span>
+                            </div>
+                            <div class="text-lg font-bold text-green-700">₹${emiAmount}/mo</div>
+                        </div>
+                        <div class="bg-blue-50 p-3 rounded-lg">
+                            <div class="flex items-center justify-center gap-2 mb-1">
+                                <i data-lucide="percent" class="w-4 h-4 text-blue-600"></i>
+                                <span class="text-sm font-medium text-blue-800">Discount</span>
+                            </div>
+                            <div class="text-lg font-bold text-blue-700">Up to 15%</div>
+                        </div>
+                    </div>
+                    <div class="bg-red-50 p-4 rounded-lg">
+                        <div class="flex items-center justify-center gap-2 mb-2">
+                            <i data-lucide="gift" class="w-5 h-5 text-red-600"></i>
+                            <span class="font-semibold text-red-800">Special Offers</span>
+                        </div>
+                        <ul class="text-sm text-red-700 space-y-1">
+                            <li>• Free home delivery</li>
+                            <li>• 1 year warranty</li>
+                            <li>• Exchange offer available</li>
+                            <li>• No cost EMI options</li>
+                        </ul>
+                    </div>
+                </div>
+            `;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            lucide.createIcons();
+        }
+
+        function closePriceModal() {
+            const modal = document.getElementById('priceModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function callNow(phoneName) {
+            currentPhone = phoneName;
+            const modal = document.getElementById('callModal');
+            const content = document.getElementById('callContent');
+
+            content.innerHTML = `
+                <div class="text-center">
+                    <h4 class="text-lg font-semibold text-gray-800 mb-3">${phoneName}</h4>
+                    <div class="bg-green-50 p-4 rounded-lg mb-4">
+                        <div class="flex items-center justify-center gap-2 mb-2">
+                            <i data-lucide="phone" class="w-5 h-5 text-green-600"></i>
+                            <span class="font-semibold text-green-800">Contact Number</span>
+                        </div>
+                        <div class="text-2xl font-bold text-green-700 mb-2">+91-9876543210</div>
+                        <p class="text-sm text-green-600">Available 24/7</p>
+                    </div>
+                    <div class="bg-blue-50 p-4 rounded-lg">
+                        <div class="flex items-center justify-center gap-2 mb-2">
+                            <i data-lucide="clock" class="w-5 h-5 text-blue-600"></i>
+                            <span class="font-semibold text-blue-800">Quick Response</span>
+                        </div>
+                        <ul class="text-sm text-blue-700 space-y-1">
+                            <li>• Call back within 5 minutes</li>
+                            <li>• Best price guaranteed</li>
+                            <li>• Expert consultation</li>
+                            <li>• Free home demo</li>
+                        </ul>
+                    </div>
+                </div>
+            `;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            lucide.createIcons();
+        }
+
+        function closeCallModal() {
+            const modal = document.getElementById('callModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function initiateCall() {
+            if (currentPhone) {
+                // In a real app, this would initiate an actual call
+                alert(`Initiating call for ${currentPhone}...\n\nOur executive will contact you shortly!`);
+                closeCallModal();
+            }
+        }
+
+        // Close modals when clicking outside
+        document.getElementById('priceModal').addEventListener('click', function (e) {
+            if (e.target === this) {
+                closePriceModal();
+            }
+        });
+
+        document.getElementById('callModal').addEventListener('click', function (e) {
+            if (e.target === this) {
+                closeCallModal();
+            }
+        });
+
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', function () {
+            renderPhones();
+            lucide.createIcons();
+        });
+    </script>
+</body>
+
+</html>

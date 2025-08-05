@@ -1,0 +1,1812 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mobinet - Premium Mobile Phone Store | Latest Smartphones</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+        <link rel="shortcut icon" href="../images/brands/logo.png" type="image/x-icon">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        poppins: ["Poppins", "sans-serif"],
+                    },
+                    colors: {
+                        "deep-blue": "#0f172a",
+                        "electric-blue": "#3b82f6",
+                        "premium-gold": "#f59e0b",
+                        emerald: "#10b981",
+                    },
+                    animation: {
+                        "fade-in": "fadeIn 1s ease-out",
+                        "slide-up": "slideUp 0.8s ease-out",
+                        float: "float 6s ease-in-out infinite",
+                        "pulse-slow": "pulse 3s infinite",
+                        "bounce-slow": "bounce 2s infinite",
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg,
+                    #450a0a 0%,
+                    /* Deep dark red */
+                    #b91c1c 50%,
+                    /* Bold red */
+                    #dc2626 70%,
+                    /* Vivid warm red */
+                    #f87171 100%
+                    /* Light coral red */
+                );
+        }
+
+
+        .gradient-bg-2 {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .gradient-bg-3 {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .gradient-bg-4 {
+            background: linear-gradient(135deg,
+                    #0f172a 0%,
+                    #1e293b 10%,
+                    #3b82f6 70%,
+                    #8b5cf6 100%);
+        }
+
+        .gradient-bg-5 {
+            background: linear-gradient(135deg,
+                    #fdfcfb 30%,
+                    #e2d1c3 80%,
+                    #f3bba3 100%);
+        }
+
+        .gradient-bg-6 {
+            background: linear-gradient(135deg,
+                    #e0f2fe 30%,
+                    #c7d2fe 80%,
+                    #a5b4fc 100%);
+        }
+
+        .glass-effect {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .hover-lift {
+            transition:
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .brand-hover {
+            transition:
+                transform 0.3s ease,
+                filter 0.3s ease;
+        }
+
+        .brand-hover:hover {
+            transform: scale(1.1);
+            filter: brightness(1.2);
+        }
+
+        #scroll {
+            width: 100%;
+            padding: 3vw 0vw;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #scroll::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 20%;
+            height: 100%;
+            z-index: 2;
+        }
+
+        #scroll::after {
+            content: "";
+            position: absolute;
+            right: 0;
+            top: 0;
+            width: 20%;
+            height: 100%;
+            z-index: 2;
+        }
+
+        #img-box {
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            -ms-flex-negative: 0;
+            flex-shrink: 0;
+            gap: 40;
+            -webkit-animation-name: anime;
+            animation-name: anime;
+            -webkit-animation-duration: 15s;
+            animation-duration: 20s;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+            -webkit-animation-timing-function: linear;
+            animation-timing-function: linear;
+            overflow: hidden;
+        }
+
+        #img-box img {
+            width: 10vw;
+            height: 10vw;
+            min-width: 80px;
+            min-height: 80px;
+            max-width: 120px;
+            max-height: 120px;
+            object-fit: contain;
+            border-radius: 8px;
+            padding: 10px;
+        }
+
+        @-webkit-keyframes anime {
+            form {
+                -webkit-transform: translate(0);
+                transform: translate(0);
+            }
+
+            to {
+                -webkit-transform: translate(-100%);
+                transform: translate(-100%);
+            }
+        }
+
+        @keyframes anime {
+            form {
+                -webkit-transform: translate(0);
+                transform: translate(0);
+            }
+
+            to {
+                -webkit-transform: translate(-100%);
+                transform: translate(-100%);
+            }
+        }
+
+        @media (max-width: 768px) {
+            #img-box img {
+                width: 120px;
+                height: 90px;
+                padding: 10px;
+            }
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .transition-all {
+            transition: all 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideRight {
+            from {
+                opacity: 0;
+                transform: translateX(-40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hover-scale {
+            transition: all 0.3s ease;
+        }
+
+        .hover-scale:hover {
+            transform: scale(1.02);
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg,
+                    #450a0a 0%,
+                    /* Deep dark red */
+                    #b91c1c 50%,
+                    /* Bold red */
+                    #dc2626 70%,
+                    /* Vivid warm red */
+                    #f87171 100%
+                    /* Light coral red */
+                );
+        }
+    </style>
+</head>
+
+<body class="font-poppins bg-white">
+
+        <div class="fixed bottom-6 right-6 z-40">
+        <a href="https://wa.me/919937075803?text=Hi%2C%20I%20am%20interested%20in%20Mobinet's%20mobile%20products.%20Please%20share%20more%20details.
+"
+            target="_blank"
+            class="bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transform hover:scale-110 transition-all duration-300 animate-bounce-slow">
+            <i class="fab fa-whatsapp text-2xl"></i>
+        </a>
+    </div>
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 id="nav-title" class="text-2xl font-bold text-white flex items-center gap-2">
+                            <!-- <i class="fas fa-mobile-alt mr-2 text-electric-blue"></i> -->
+                            <img src="./images/brands/logo.png" alt="Mobinet Logo" class="h-16 w-auto">
+                        </h1>
+
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium transition-colors hover:text-electric-blue text-white">Home</a>
+                        <a href="#about"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium transition-colors hover:text-electric-blue text-white">About</a>
+                        <a href="#brands"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium transition-colors hover:text-electric-blue text-white">Brands</a>
+                        <a href="#products"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium transition-colors hover:text-electric-blue text-white">Products</a>
+                        <a href="#contact"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium transition-colors hover:text-electric-blue text-white">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="p-2 rounded-md text-white">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden bg-white shadow-lg hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home"
+                    class="block text-gray-700 hover:text-electric-blue px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="#about"
+                    class="block text-gray-700 hover:text-electric-blue px-3 py-2 rounded-md text-base font-medium">About</a>
+                <a href="#brands"
+                    class="block text-gray-700 hover:text-electric-blue px-3 py-2 rounded-md text-base font-medium">Brands</a>
+                <a href="#products"
+                    class="block text-gray-700 hover:text-electric-blue px-3 py-2 rounded-md text-base font-medium">Products</a>
+                <a href="#contact"
+                    class="block text-gray-700 hover:text-electric-blue px-3 py-2 rounded-md text-base font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center gradient-bg overflow-hidden">
+        <div class="absolute inset-0 bg-black/20"></div>
+        <!-- Floating Elements -->
+        <div class="absolute top-20 left-10 animate-float opacity-20">
+            <i class="fas fa-mobile-alt text-white text-8xl"></i>
+        </div>
+        <div class="absolute bottom-20 right-10 animate-float opacity-20" style="animation-delay: 2s">
+            <i class="fab fa-apple text-white text-6xl"></i>
+        </div>
+        <div class="absolute top-1/3 right-20 animate-float opacity-20" style="animation-delay: 4s">
+            <i class="fab fa-android text-white text-7xl"></i>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center text-white animate-slide-up">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                    Discover the <span class="text-premium-gold">Future</span><br />
+                    of Mobile and Electronics
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto font-light">
+                    Premium smartphone and electronics items from all leading brands with unbeatable prices,
+                    genuine warranty, and exceptional customer service
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#brands"
+                        class="bg-premium-gold text-deep-blue px-8 py-4 rounded-full font-semibold text-lg hover-lift hover:bg-yellow-400 transition-all duration-300">
+                        <i class="fas fa-shopping-cart mr-2"></i>Our Brands
+                    </a>
+                    <a href="remonaded.html"
+                        class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover-lift hover:bg-white hover:text-deep-blue transition-all duration-300">
+                        <i class="fas fa-play mr-2"></i>View Collection
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 gradient-bg-4 relative overflow-hidden">
+        <!-- Background Decorations -->
+        <div
+            class="absolute top-0 left-0 w-72 h-72 bg-gradient-to-br from-primary/20 to-secondary/20 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2">
+        </div>
+        <div
+            class="absolute bottom-0 right-0 w-96 h-96 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full blur-3xl translate-x-1/2 translate-y-1/2">
+        </div>
+
+        <div class="container mx-auto px-4 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+                <div
+                    class="inline-flex text-red-600 items-center bg-gradient-to-r from-primary to-secondary px-6 py-2 rounded-full text-xl font-semibold mb-4 animate-fade-in">
+                    <i class="fas fa-star mr-2 text-red-600"></i>
+                    Since 2000
+                </div>
+                <h2 class="text-5xl font-bold mb-6 animate-fade-in">
+                    <span class="gradient-text">About</span>
+                    <span class="text-gray-900">Mobinet</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto animate-fade-in">
+                    Two decades of excellence in mobile retail and technology
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-stretch">
+                <!-- Brothers Section -->
+                <div class="animate-slide-right h-full">
+                    <div
+                        class="bg-white/80 backdrop-blur-lg rounded-3xl p-8 shadow-2xl border border-white/20 hover-scale h-full flex flex-col justify-between">
+                        <div>
+                            <div class="text-center mb-8">
+                                <h3 class="text-3xl font-bold mb-2">
+                                    <span class="gradient-text">The Visionary</span>
+                                    <span class="text-gray-900">Brothers</span>
+                                </h3>
+                                <p class="text-gray-600">Founders & Leaders of Mobinet</p>
+                            </div>
+
+                            <div class="space-y-8">
+                                <!-- Srinivas -->
+                                <div class="group">
+                                    <div
+                                        class="bg-gradient-to-br from-primary/10 to-secondary/10 rounded-2xl p-6 border border-primary/20 hover:border-primary/40 transition-all duration-300">
+                                        <div class="flex items-center space-x-6">
+                                            <div
+                                                class="w-20 h-20 bg-gradient-to-br from-primary to-secondary rounded-2xl flex items-center justify-center text-white text-2xl font-bold shadow-lg group-hover:scale-110 transition-transform duration-300">
+                                                <i class="fas fa-user"></i>
+                                            </div>
+                                            <div class="flex-1">
+                                                <h4 class="text-xl font-bold text-gray-900 mb-1">Srinivas</h4>
+                                                <p class="text-primary font-semibold mb-1">Founder </p>
+                                                <p class="text-sm text-gray-600">Visionary leader with 24+ years in
+                                                    mobile retail</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Ravi -->
+                                <div class="group">
+                                    <div
+                                        class="bg-gradient-to-br from-secondary/10 to-accent/10 rounded-2xl p-6 border border-secondary/20 hover:border-secondary/40 transition-all duration-300">
+                                        <div class="flex items-center space-x-6">
+                                            <div
+                                                class="w-20 overflow-hidden h-20 bg-gradient-to-br from-secondary to-accent rounded-2xl flex items-center justify-center text-white text-2xl font-bold shadow-lg group-hover:scale-110 transition-transform duration-300">
+                                                <img src="./mobile-images/ravi.jpg" class="w-full h-full object-cover" alt="">
+                                            </div>
+                                            <div class="flex-1">
+                                                <h4 class="text-xl font-bold text-gray-900 mb-1">Ravi</h4>
+                                                <p class="text-secondary font-semibold mb-1">Founder </p>
+                                                <p class="text-sm text-gray-600">Operations expert driving business
+                                                    excellence</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="w-full flex items-center justify-center">
+                                    <div class="sm:w-[50vh] sm:h-[50vh]  overflow-hidden rounded-full">
+                                        <img src="mobile-images/sirlogo.jpg" class="w-full h-full object-cover"
+                                            alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Partnership Badge -->
+                        <div class="mt-8 text-center">
+                            <div
+                                class="inline-flex items-center gradient-bg text-white px-6 py-3 rounded-full font-semibold shadow-lg">
+                                <i class="fas fa-handshake mr-3"></i>
+                                Partnership Since 2000
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Journey Section -->
+                <div class="animate-slide-up h-full">
+                    <div
+                        class="bg-white/80 backdrop-blur-lg rounded-3xl p-8 shadow-2xl border border-white/20 hover-scale h-full flex flex-col justify-between">
+                        <div>
+                            <div class="mb-8">
+                                <div class="flex items-center mb-4">
+                                    <div
+                                        class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center text-white">
+                                        <i class="fas fa-mobile-alt text-4xl text-red-600"></i>
+                                    </div>
+                                    <h3 class="text-3xl font-bold ml-4">
+                                        <span class="gradient-text">Our</span>
+                                        <span class="text-gray-900">Journey</span>
+                                    </h3>
+                                </div>
+                            </div>
+
+                            <div class="prose prose-lg text-gray-700 leading-relaxed">
+                                <p class="text-base mb-6">
+                                    <span class="font-bold text-primary text-red-600">Mobinet</span> began its journey
+                                    in the year
+                                    <span class="text-red-600 font-bold text-secondary">2000</span> with a humble store
+                                    at
+                                    <span class="text-red-600 font-semibold text-accent">Mayuree Tower</span>, founded
+                                    by two visionary brothers,
+                                    <span class="font-bold text-primary text-red-600">Srinivas</span> and
+                                    <span class="text-red-600 font-bold text-secondary">Ravi</span>.
+                                </p>
+
+                                <p class="mb-6 text-base">
+                                    What started as a small mobile shop has today transformed into one of the most
+                                    <span class="font-bold text-success">trusted mobile retail brands</span> in
+                                    Berhampur.
+                                    Through hard work, innovation, and commitment to customer satisfaction, the duo has
+                                    successfully expanded Mobinet into a thriving chain of
+                                    <span class="font-bold text-primary text-red-600 text-xl">4 modern showrooms</span>
+                                    across the city.
+                                </p>
+
+                                <p class="mb-6">
+                                    Each store reflects their passion for technology and dedication to providing the
+                                    <span class="text-red-600 font-semibold text-accent">best deals</span>,
+                                    <span class="font-semibold text-secondary">latest gadgets</span>, and
+                                    <span class="font-semibold text-success">exceptional service</span>.
+                                </p>
+
+                                <p class="text-base font-semibold">
+                                    With over <span class="text-xl font-bold text-primary text-red-600">two
+                                        decades</span> of excellence,
+                                    Mobinet continues to set new standards in mobile retail, proudly serving
+                                    <span class="font-bold text-success">thousands of happy customers</span>.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Stats Section -->
+                        <div class="mt-8 grid grid-cols-2 gap-4">
+                            <div
+                                class="bg-gradient-to-br from-primary/10 to-primary/5 rounded-2xl p-4 text-center border border-primary/20">
+                                <div class="text-3xl font-bold text-primary text-red-600 mb-1">24+</div>
+                                <div class="text-sm text-gray-600 font-medium">Years of Excellence</div>
+                            </div>
+                            <div
+                                class="bg-gradient-to-br from-secondary/10 to-secondary/5 rounded-2xl p-4 text-center border border-secondary/20">
+                                <div class="text-3xl text-red-600 font-bold text-secondary mb-1">4</div>
+                                <div class="text-sm text-gray-600 font-medium">Modern Showrooms</div>
+                            </div>
+                            <div
+                                class="bg-gradient-to-br from-success/10 to-success/5 rounded-2xl p-4 text-center border border-success/20">
+                                <div class="text-3xl font-bold text-success mb-1">500K+</div>
+                                <div class="text-sm text-gray-600 font-medium">Happy Customers</div>
+                            </div>
+                            <div
+                                class="bg-gradient-to-br from-accent/10 to-accent/5 rounded-2xl p-4 text-center border border-accent/20">
+                                <div class="text-3xl font-bold text-accent mb-1">500+</div>
+                                <div class="text-sm text-gray-600 font-medium">Products Available</div>
+                            </div>
+                        </div>
+
+                        <!-- Trust Badges -->
+                        <div class="mt-8 flex flex-wrap justify-center gap-3">
+                            <div class="gradient-bg text-white px-4 py-2 rounded-full text-sm font-semibold">
+                                <i class="fas fa-award mr-2"></i>
+                                Trusted Brand
+                            </div>
+                            <div class="gradient-bg text-white px-4 py-2 rounded-full text-sm font-semibold">
+                                <i class="fas fa-shield-alt mr-2"></i>
+                                Authentic Products
+                            </div>
+                            <div class="gradient-bg text-white px-4 py-2 rounded-full text-sm font-semibold">
+                                <i class="fas fa-heart mr-2"></i>
+                                Customer First
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Brands Section -->
+    <section id="brands" class="py-20 gradient-bg-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold text-deep-blue mb-4">
+                    Premium <span class="text-red-500">Brands</span> We Carry
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Authorized dealer for all major smartphone brands
+                </p>
+            </div>
+
+            <div id="scroll">
+                <div id="img-box" class="flex gap-4">
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/apple.png" alt="Apple Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">Apple</h3>
+                    </div>
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/oneplus.png" alt="OnePlus Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">OnePlus</h3>
+                    </div>
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/xiaomi.png" alt="Xiaomi Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">Xiaomi</h3>
+                    </div>
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/vivo.png" alt="Vivo Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">Vivo</h3>
+                    </div>
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/oppo.png" alt="Oppo Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">Oppo</h3>
+                    </div>
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/realme.png" alt="Realme Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">realme</h3>
+                    </div>
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/huawei.png" alt="Huawei Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">Sumsung</h3>
+                    </div>
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/nothing.jpg" alt="Huawei Logo" class="bg-center" />
+                        <h3 class="font-semibold text-deep-blue text-sm">Nothing</h3>
+                    </div>
+                </div>
+                <div id="img-box" class="flex gap-4 ml-4">
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/apple.png" alt="Apple Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">Apple</h3>
+                    </div>
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/oneplus.png" alt="OnePlus Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">OnePlus</h3>
+                    </div>
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/xiaomi.png" alt="Xiaomi Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">Xiaomi</h3>
+                    </div>
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/vivo.png" alt="Vivo Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">Vivo</h3>
+                    </div>
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/oppo.png" alt="Oppo Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">Oppo</h3>
+                    </div>
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/realme.png" alt="Realme Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">realme</h3>
+                    </div>
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/huawei.png" alt="Huawei Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">Sumsung</h3>
+                    </div>
+                    <div class="bg-white rounded-2xl p-2 text-center transition duration-300 cursor-pointer">
+                        <img src="images/brands/nothing.jpg" alt="Huawei Logo" class="" />
+                        <h3 class="font-semibold text-deep-blue text-sm">Nothing</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#accessories"
+                    class="bg-electric-blue text-white px-8 py-4 rounded-full font-semibold text-lg hover-lift hover:bg-blue-600 transition-all duration-300 inline-block">
+                    <i class="fas fa-arrow-right mr-2"></i>Explore All Products
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gradient-to-br from-blue-200 via-indigo-400 to-purple-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold text-deep-blue mb-4">
+                    Why Choose <span class="text-electric-blue">Mobinet</span>?
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Your trusted partner for premium mobile phones with exceptional
+                    service and unmatched quality
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="text-center group hover-lift bg-white rounded-2xl p-8 shadow-lg">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-r from-electric-blue to-blue-600 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-shield-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-deep-blue mb-3">
+                        Genuine Warranty
+                    </h3>
+                    <p class="text-gray-600">
+                        Official warranty on all products with comprehensive after-sales
+                        support
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="text-center group hover-lift bg-white rounded-2xl p-8 shadow-lg">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-r from-emerald to-green-600 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-credit-card text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-deep-blue mb-3">
+                        Easy EMI Options
+                    </h3>
+                    <p class="text-gray-600">
+                        Flexible payment plans with 0% interest EMI on all major credit
+                        cards
+                    </p>
+                </div>
+
+                <!-- Feature 3: Exchange Offers -->
+                <div class="text-center group hover-lift bg-white rounded-2xl p-8 shadow-lg">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-r from-green-500 to-emerald-600 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-sync-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-deep-blue mb-3">
+                        Exchange Offers
+                    </h3>
+                    <p class="text-gray-600">
+                        Get the best value for your old phone with instant exchange deals.
+                    </p>
+                </div>
+
+                <!-- Feature 4: In-Store Demo -->
+                <div class="text-center group hover-lift bg-white rounded-2xl p-8 shadow-lg">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-eye text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-deep-blue mb-3">
+                        In-Store Demo
+                    </h3>
+                    <p class="text-gray-600">
+                        Experience live demos of the latest smartphones before you buy.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Launches Section -->
+    <section id="products" class="py-20 gradient-bg-5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold text-deep-blue mb-4">
+                    🚀 New <span class="text-electric-blue">Launches</span>
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Be the first to experience the latest technology
+                </p>
+            </div>
+
+            <div id="new-launches-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Products will be dynamically inserted here -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Recommended Phones Section -->
+    <section class="py-20 gradient-bg-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold text-deep-blue mb-4">
+                    ⭐ <span class="text-electric-blue">Recommended</span> Phones
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Customer favorites with excellent ratings and reviews
+                </p>
+            </div>
+
+            <div id="recommended-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Recommended products will be dynamically inserted here -->
+            </div>
+             <div class="text-center w-full mt-10 ">
+                <a href="remonaded.html"
+                    class="inline-flex bg-red-600 items-center gap-3 bg-luxury-gold text-luxury-dark px-6 py-3 rounded-full font-semibold text-lg hover:bg-yellow-400 transition-all duration-300 shadow-md">
+                    <i class="fas fa-store text-xl"></i>
+                    See All Products
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accessories Section -->
+    <section id="accessories" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4 animate-fade-in">Premium Accessories</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto animate-fade-in">
+                    High-quality mobile accessories with warranty guarantee
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Neckband (original) -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover-scale">
+                    <div class="h-80 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                        <img class="w-full h-full object-cover"
+                            src="https://i.pinimg.com/736x/01/ef/54/01ef542bc1053ebce3a1dcac9ffb5b97.jpg" alt="">
+                    </div>
+                    <div
+                        class="bg-green-50 border-t border-green-200 text-green-700 px-4 py-2 text-sm font-semibold flex items-center gap-2">
+                        <i class="fas fa-shield-check"></i>
+                        6 Months Warranty
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Wireless Neckband</h3>
+                        <p class="text-gray-600 text-sm mb-3">Superior sound, lasting comfort.</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center text-yellow-500 text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="ml-1 text-gray-600">(4.8)</span>
+                            </div>
+                            <div class="text-primary font-bold text-sm">₹999 - ₹2999</div>
+                        </div>
+                        <button onclick="showProductDetails('Wireless Neckband')"
+                            class="w-full bg-gradient-to-r from-primary to-secondary text-white py-2 rounded-lg hover:shadow-md transform hover:scale-105 transition-all duration-300 text-sm font-semibold">
+                            <i class="fas fa-shopping-cart mr-1"></i> View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Charger (modified) -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover-scale">
+                    <div class="h-64 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center">
+                        <img class="w-full h-full object-cover object-top"
+                            src="https://i.pinimg.com/1200x/95/0f/19/950f1974851c2d001ed8b3b25f22d700.jpg" alt="">
+                    </div>
+                    <div
+                        class="bg-green-50 border-t border-green-200 text-green-700 px-4 py-2 text-sm font-semibold flex items-center gap-2">
+                        <i class="fas fa-shield-check"></i>
+                        12 Months Warranty
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Fast Chargers</h3>
+                        <p class="text-gray-600 text-sm mb-3">High-speed charging cables and adapters compatible with
+                            all major brands.</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center text-yellow-500 text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="ml-1 text-gray-600">(4.9)</span>
+                            </div>
+                            <div class="text-primary font-bold text-sm">₹1299 - ₹4500</div>
+                        </div>
+                        <button onclick="showProductDetails('Fast Chargers')"
+                            class="w-full bg-gradient-to-r from-primary to-secondary text-white py-2 rounded-lg hover:shadow-md transform hover:scale-105 transition-all duration-300 text-sm font-semibold">
+                            <i class="fas fa-shopping-cart mr-1"></i> View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Headphones (modified) -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover-scale">
+                    <div class="h-64 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                        <img class="w-full h-full object-cover object-center"
+                            src="https://i.pinimg.com/736x/52/34/e2/5234e24fab21b1603f61b4f22a37dee0.jpg" alt="">
+                    </div>
+                    <div
+                        class="bg-green-50 border-t border-green-200 text-green-700 px-4 py-2 text-sm font-semibold flex items-center gap-2">
+                        <i class="fas fa-shield-check"></i>
+                        12 Months Warranty
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Premium Headphones</h3>
+                        <p class="text-gray-600 text-sm mb-3">Over-ear and on-ear headphones with noise cancellation and
+                            premium audio quality.</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center text-yellow-500 text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="ml-1 text-gray-600">(4.7)</span>
+                            </div>
+                            <div class="text-primary font-bold text-sm">₹399 - ₹1999</div>
+                        </div>
+                        <button onclick="showProductDetails('Premium Headphones')"
+                            class="w-full bg-gradient-to-r from-primary to-secondary text-white py-2 rounded-lg hover:shadow-md transform hover:scale-105 transition-all duration-300 text-sm font-semibold">
+                            <i class="fas fa-shopping-cart mr-1"></i> View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Earbuds (modified) -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover-scale">
+                    <div class="h-64 bg-gradient-to-br from-pink-400 to-pink-600 flex items-center justify-center">
+                        <img class="w-full h-full object-cover object-center"
+                            src="https://i.pinimg.com/736x/e3/e1/e6/e3e1e60cc6f18e662a3265498d3e2fb4.jpg" alt="">
+                    </div>
+                    <div
+                        class="bg-green-50 border-t border-green-200 text-green-700 px-4 py-2 text-sm font-semibold flex items-center gap-2">
+                        <i class="fas fa-shield-check"></i>
+                        6 Months Warranty
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Wireless Earbuds</h3>
+                        <p class="text-gray-600 text-sm mb-3">True wireless earbuds with active noise cancellation and
+                            touch controls.</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center text-yellow-500 text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="ml-1 text-gray-600">(4.6)</span>
+                            </div>
+                            <div class="text-primary font-bold text-sm">₹1199 - ₹2999</div>
+                        </div>
+                        <button onclick="showProductDetails('Wireless Earbuds')"
+                            class="w-full bg-gradient-to-r from-primary to-secondary text-white py-2 rounded-lg hover:shadow-md transform hover:scale-105 transition-all duration-300 text-sm font-semibold">
+                            <i class="fas fa-shopping-cart mr-1"></i> View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Speakers (modified) -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover-scale">
+                    <div class="h-64 bg-gradient-to-br from-red-400 to-red-600 flex items-center justify-center">
+                        <img class="w-full h-full object-cover object-center"
+                            src="https://i.pinimg.com/736x/35/31/68/353168209e384183abbd65dc9ad59620.jpg" alt="">
+                    </div>
+                    <div
+                        class="bg-green-50 border-t border-green-200 text-green-700 px-4 py-2 text-sm font-semibold flex items-center gap-2">
+                        <i class="fas fa-shield-check"></i>
+                        12 Months Warranty
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Bluetooth Speakers</h3>
+                        <p class="text-gray-600 text-sm mb-3">Portable and home speakers with powerful bass and crystal
+                            clear sound quality.</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center text-yellow-500 text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="ml-1 text-gray-600">(4.8)</span>
+                            </div>
+                            <div class="text-primary font-bold text-sm">₹3,999 - ₹12,999</div>
+                        </div>
+                        <button onclick="showProductDetails('Bluetooth Speakers')"
+                            class="w-full bg-gradient-to-r from-primary to-secondary text-white py-2 rounded-lg hover:shadow-md transform hover:scale-105 transition-all duration-300 text-sm font-semibold">
+                            <i class="fas fa-shopping-cart mr-1"></i> View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TV (modified) -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover-scale">
+                    <div class="h-64 bg-gradient-to-br from-indigo-400 to-indigo-600 flex items-center justify-center">
+                        <img class="w-full h-full object-cover object-center"
+                            src="https://i.pinimg.com/1200x/cf/24/6a/cf246a90a57a2d29c2045fffb9714eda.jpg" alt="">
+                    </div>
+                    <div
+                        class="bg-green-50 border-t border-green-200 text-green-700 px-4 py-2 text-sm font-semibold flex items-center gap-2">
+                        <i class="fas fa-shield-check"></i>
+                        24 Months Warranty
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Smart TVs</h3>
+                        <p class="text-gray-600 text-sm mb-3">LED, OLED and Smart TVs with 4K resolution and streaming
+                            capabilities.</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center text-yellow-500 text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="ml-1 text-gray-600">(4.9)</span>
+                            </div>
+                            <div class="text-primary font-bold text-sm">₹9,999 - ₹49,999</div>
+                        </div>
+                        <button onclick="showProductDetails('Smart TVs')"
+                            class="w-full bg-gradient-to-r from-primary to-secondary text-white py-2 rounded-lg hover:shadow-md transform hover:scale-105 transition-all duration-300 text-sm font-semibold">
+                            <i class="fas fa-shopping-cart mr-1"></i> View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Freez -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover-scale">
+                    <div class="h-64 bg-gradient-to-br from-pink-400 to-pink-600 flex items-center justify-center">
+                        <img class="w-full h-full object-cover object-center"
+                            src="https://i.pinimg.com/1200x/b7/17/05/b7170513da7a49870e927714c3ef66cd.jpg"
+                            alt="Freez">
+                    </div>
+                    <div
+                        class="bg-green-50 border-t border-green-200 text-green-700 px-4 py-2 text-sm font-semibold flex items-center gap-2">
+                        <i class="fas fa-shield-check"></i> 12 Months Warranty
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Freez</h3>
+                        <p class="text-gray-600 text-sm mb-3">Double-door refrigerators with fast cooling and energy
+                            efficiency.</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center text-yellow-500 text-sm">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                <span class="ml-1 text-gray-600">(4.7)</span>
+                            </div>
+                            <div class="text-primary font-bold text-sm">₹17,000 - ₹49,000</div>
+                        </div>
+                        <button onclick="showProductDetails('Freez')"
+                            class="w-full bg-gradient-to-r from-primary to-secondary text-white py-2 rounded-lg hover:shadow-md transform hover:scale-105 transition-all duration-300 text-sm font-semibold">
+                            <i class="fas fa-shopping-cart mr-1"></i> View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Washing Machine -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover-scale">
+                    <div class="h-64 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                        <img class="w-full h-full object-cover object-center"
+                            src="https://i.pinimg.com/736x/ed/a2/47/eda24797972f319ea23eb58af92c8a89.jpg"
+                            alt="Washing Machine">
+                    </div>
+                    <div
+                        class="bg-green-50 border-t border-green-200 text-green-700 px-4 py-2 text-sm font-semibold flex items-center gap-2">
+                        <i class="fas fa-shield-check"></i> 24 Months Warranty
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Washing Machine</h3>
+                        <p class="text-gray-600 text-sm mb-3">Top & front-load machines with quick wash and smart
+                            inverter.</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center text-yellow-500 text-sm">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="far fa-star"></i>
+                                <span class="ml-1 text-gray-600">(4.6)</span>
+                            </div>
+                            <div class="text-primary font-bold text-sm">₹12,000 - ₹49,000</div>
+                        </div>
+                        <button onclick="showProductDetails('Washing Machine')"
+                            class="w-full bg-gradient-to-r from-primary to-secondary text-white py-2 rounded-lg hover:shadow-md transform hover:scale-105 transition-all duration-300 text-sm font-semibold">
+                            <i class="fas fa-shopping-cart mr-1"></i> View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Air Conditioner -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover-scale">
+                    <div class="h-64 bg-gradient-to-br from-sky-400 to-sky-600 flex items-center justify-center">
+                        <img class="w-full h-full object-cover object-center"
+                            src="https://i.pinimg.com/1200x/8f/d0/9e/8fd09ecb77c87ac74465dfd7e791be91.jpg"
+                            alt="AC">
+                    </div>
+                    <div
+                        class="bg-green-50 border-t border-green-200 text-green-700 px-4 py-2 text-sm font-semibold flex items-center gap-2">
+                        <i class="fas fa-shield-check"></i> 12 Months Warranty
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Air Conditioner</h3>
+                        <p class="text-gray-600 text-sm mb-3">Split and inverter ACs with fast cooling and energy saving
+                            features.</p>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center text-yellow-500 text-sm">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+                                <span class="ml-1 text-gray-600">(4.5)</span>
+                            </div>
+                            <div class="text-primary font-bold text-sm">₹30,000 - ₹60,000</div>
+                        </div>
+                        <button onclick="showProductDetails('Air Conditioner')"
+                            class="w-full bg-gradient-to-r from-primary to-secondary text-white py-2 rounded-lg hover:shadow-md transform hover:scale-105 transition-all duration-300 text-sm font-semibold">
+                            <i class="fas fa-shopping-cart mr-1"></i> View Details
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Warranty Information -->
+            <div class="mt-16 bg-gradient-to-r from-green-50 to-blue-50 rounded-2xl p-8 text-center">
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">
+                    <i class="fas fa-shield-alt text-green-500 mr-3"></i>
+                    Warranty Guarantee
+                </h3>
+                <p class="text-gray-600 mb-6 max-w-3xl mx-auto">
+                    All our products come with manufacturer warranty. We provide hassle-free warranty claims and
+                    excellent after-sales service.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-xl p-4 shadow-md">
+                        <i class="fas fa-tools text-2xl text-primary mb-2"></i>
+                        <h4 class="font-semibold text-gray-900">Free Repair</h4>
+                        <p class="text-sm text-gray-600">During warranty period</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 shadow-md">
+                        <i class="fas fa-exchange-alt text-2xl text-primary mb-2"></i>
+                        <h4 class="font-semibold text-gray-900">Easy Replacement</h4>
+                        <p class="text-sm text-gray-600">Quick replacement process</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 shadow-md">
+                        <i class="fas fa-headset text-2xl text-primary mb-2"></i>
+                        <h4 class="font-semibold text-gray-900">24/7 Support</h4>
+                        <p class="text-sm text-gray-600">Customer service support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section id="contact" class="py-16 bg-gradient-to-r from-indigo-300 via-purple-600 to-pink-400">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold heading-font text-gray-800 mb-4 fade-in">Visit Our Store</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto fade-in">
+                    Experience premium fashion in person at Krishna Fashion
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div class="fade-in">
+                    <div class="bg-gradient-to-br from-[#471396] to-[#B13BFF] rounded-2xl p-8 text-white">
+                        <h3 class="text-2xl font-bold mb-6">Get in Touch</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-4">
+                                <div
+                                    class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center shrink-0">
+                                    <i class="fas fa-map-marker-alt text-xl text-white"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="font-semibold text-white">Address</h4>
+                                    <p class="text-purple-100 text-sm sm:text-base leading-snug">
+                                        Gandhi Nagar main road, Brahmapur, Odisha 760001
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Phone</h4>
+                                    <p class="text-purple-100">+91 99370 75803</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Email</h4>
+                                    <p class="text-purple-100">info@mobinet.com</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Store Hours</h4>
+                                    <p class="text-purple-100">Mon - Sun: 10:00 AM - 9:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fade-in">
+                    <div class="bg-gray-100 rounded-2xl p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">Store Location</h3>
+
+                        <div class="h-64 md:h-40 w-full rounded-xl overflow-hidden">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3765.385107001882!2d84.78654501023784!3d19.309088344539504!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3d5172c50ac79f%3A0x4f45cf82fc473aed!2sMobinet%20Retail%20-%20A%20Complete%20Mobile%20Store%20and%20Electronics!5e0!3m2!1sen!2sin!4v1751867487708!5m2!1sen!2sin"
+                                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+
+                        <div class="mt-6 flex flex-col md:flex-row md:space-x-4 space-y-4 md:space-y-0">
+                            <a href="https://maps.app.goo.gl/Q56hUToHjadJqtJy9" target="_blank" class="flex-1">
+                                <button
+                                    class="w-full bg-[#471396] text-white py-3 rounded-xl font-semibold hover:bg-[#B13BFF] transition-colors">
+                                    Get Directions
+                                </button>
+                            </a>
+                            <a href="tel:+919437061873" class="flex-1">
+                                <button
+                                    class="w-full border-2 border-[#471396] text-[#471396] py-3 rounded-xl font-semibold hover:bg-[#471396] hover:text-white transition-colors">
+                                    Call Store
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-deep-blue text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-mobile-alt text-3xl  text-red-600 text-electric-blue"></i>
+                        <img class="h-16" src="images/brands/logo.png" alt="">
+                    </div>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        Your premium destination for the latest smartphones and mobile
+                        accessories. Trusted by thousands of customers nationwide.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/share/1CAHNMqdQj/"
+                            class="w-10 h-10 bg-electric-blue rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors">
+                            <i class="fab fa-facebook-f text-2xl"></i>
+                        </a>
+                        <a href="https://www.instagram.com/mobinetretailberhampur?igsh=MWhwM3p4MmRqOWs4eQ=="
+                            class="w-10 h-10 bg-electric-blue rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                     
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-300 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#products" class="text-gray-300 hover:text-white transition-colors">Products</a>
+                        </li>
+                        <li><a href="#brands" class="text-gray-300 hover:text-white transition-colors">Brands</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Contact Info</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-electric-blue mt-1 mr-3"></i>
+                            <div>
+                                <p class="text-gray-300">Gandhi Nagar main road, Brahmapur, Odisha 76000</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-electric-blue mr-3"></i>
+                            <p class="text-gray-300">+91 99370 75803</p>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-electric-blue mr-3"></i>
+                            <p class="text-gray-300">+91 99370 71656</p>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-electric-blue mr-3"></i>
+                            <p class="text-gray-300">info@Mobinet.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2025 Mobinet. All rights reserved. | Designed with ❤️ for mobile
+                    enthusiasts
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quote Form Modal -->
+    <div id="quote-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50 p-4 hidden">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full mx-4 relative shadow-2xl">
+            <button id="close-modal" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 transition-colors">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+
+            <div class="text-center mb-6">
+                <div class="w-16 h-16 bg-electric-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-quote-right text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-deep-blue">Get Quote</h3>
+                <p id="selected-phone-name" class="text-gray-600 mt-2"></p>
+            </div>
+
+            <form id="quote-form" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">
+                        <i class="fas fa-user mr-2 text-electric-blue"></i>Full Name
+                    </label>
+                    <input type="text" id="full-name" required
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-electric-blue focus:border-transparent transition-all"
+                        placeholder="Enter your full name">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">
+                        <i class="fas fa-phone mr-2 text-electric-blue"></i>Mobile Number
+                    </label>
+                    <input type="tel" id="mobile-number" required
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-electric-blue focus:border-transparent transition-all"
+                        placeholder="Enter your mobile number">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">
+                        <i class="fas fa-envelope mr-2 text-electric-blue"></i>Email Address
+                    </label>
+                    <input type="email" id="email-address" required
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-electric-blue focus:border-transparent transition-all"
+                        placeholder="Enter your email">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">
+                        <i class="fas fa-mobile-alt mr-2 text-electric-blue"></i>Phone Model
+                    </label>
+                    <input type="text" id="phone-model"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-gray-50 text-gray-700">
+                </div>
+
+                <div class="flex gap-3 mt-8">
+                    <button type="button" id="cancel-quote"
+                        class="flex-1 bg-gray-200 text-gray-700 py-3 rounded-full font-semibold hover:bg-gray-300 transition-colors">
+                        <i class="fas fa-times mr-2"></i>Cancel
+                    </button>
+                    <button type="submit"
+                        class="flex-1 bg-electric-blue text-white py-3 rounded-full font-semibold hover:bg-blue-600 transition-colors">
+                        <i class="fas fa-paper-plane mr-2"></i>Submit Quote
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // App State
+        let appState = {
+            showQuoteForm: false,
+            selectedPhone: null,
+            mobileMenuOpen: false,
+            scrolled: false
+        };
+
+        // Product Data
+        const newLaunches = [
+            {
+                name: 'Realme 15 Pro 5G',
+                brand: 'Realme',
+                image: './images/brands/realme 15.png',
+                badges: ['New', '5G', 'Photography'],
+                rating: 4.7,
+                features: ['High‑Refresh AMOLED', 'AI Imaging', 'Up to 16 GB RAM']
+            },
+            {
+                name: 'Oppo Reno 14 Pro 5G',
+                brand: 'Oppo',
+                image: './images/brands/oppo reno.png',
+                badges: ['New', '5G', 'AI'],
+                rating: 4.5,
+                features: ['50 MP Triple Cameras', '6200 mAh Battery', 'AI Livephoto 2.0']
+            },
+            {
+                name: 'Samsung Galaxy Z Fold 7',
+                brand: 'Samsung',
+                image: './images/brands/sum fold.png',
+                badges: ['Foldable', '200MP', 'Pro'],
+                rating: 4.9,
+                features: ['8.0″ Foldable Display', '200MP Camera', 'Snapdragon 8 Elite']
+            },
+            {
+                name: 'Samsung Galaxy Z Flip 7',
+                brand: 'Samsung',
+                image: './images/brands/sum flip.png',
+                badges: ['Flip', 'Compact', 'New'],
+                rating: 4.7,
+                features: ['3.9″ Cover Display', 'Exynos 2500', 'AI Editing Tools']
+            },
+            {
+                name: 'Samsung Galaxy S25 Ultra',
+                brand: 'Samsung',
+                image: './images/brands/sum 25.png',
+                badges: ['New', '5G', 'AI'],
+                rating: 5.0,
+                features: ['Snapdragon 8 Elite', '240MP Quad Camera', '6.9″ AMOLED']
+            }
+        ];
+
+        const recommended = [
+            {
+                brand: 'Oppo',
+                name: 'Oppo A5',
+                image: './mobile-images/oppo A5.png',
+                rating: 4.5,
+                reviews: 980,
+                discount: 'Special Offer'
+            },
+            {
+                brand: 'Samsung',
+                image: './mobile-images/sumsung a16.png',
+                name: 'Samsung A16',
+                rating: 4.4,
+                reviews: 890,
+                discount: 'Limited Offer'
+            },
+            {
+                brand: 'Motorola',
+                name: 'Motorola G35',
+                image: './mobile-images/motrola g35.png',
+                rating: 4.5,
+                reviews: 650,
+                discount: 'Best Deal'
+            },
+            {
+                brand: 'Xiaomi',
+                name: 'Mi 14C',
+                image: './mobile-images/mi 14c.png',
+                rating: 4.3,
+                reviews: 420,
+                discount: 'Hot Offer'
+            },
+            {
+                brand: 'Vivo',
+                name: 'Vivo Y19',
+                image: './mobile-images/vivo y19.png',
+                rating: 4.2,
+                reviews: 380,
+                discount: 'Special Price'
+            },
+            {
+                brand: 'Oppo',
+                name: 'Oppo A5 Pro',
+                image: './mobile-images/oppo a5 pro.png',
+                rating: 4.1,
+                reviews: 290,
+                discount: 'Limited Time'
+            },
+            {
+                brand: 'Nothing',
+                name: 'Nothing CMF 2 Pro',
+                image: './mobile-images/nothing cmf.png',
+                rating: 4.0,
+                reviews: 210,
+                discount: 'Flash Sale'
+            },
+            {
+                brand: 'Oneplus',
+                name: 'OnePlus Nord CE 5',
+                image: './mobile-images/oneplus nord ce5.png',
+                rating: 4.3,
+                reviews: 180,
+                discount: 'Mega Deal'
+            }
+        ];
+
+        // Utility Functions
+        function generateStars(rating) {
+            let stars = '';
+            for (let i = 1; i <= 5; i++) {
+                if (i <= Math.floor(rating)) {
+                    stars += '<i class="fas fa-star text-xs text-yellow-400"></i>';
+                } else {
+                    stars += '<i class="fas fa-star text-xs text-gray-300"></i>';
+                }
+            }
+            return stars;
+        }
+
+        function openQuoteModal(phone) {
+            appState.selectedPhone = phone;
+            appState.showQuoteForm = true;
+
+            document.getElementById('selected-phone-name').textContent = `For: ${phone.name}`;
+            document.getElementById('phone-model').value = `${phone.name}`;
+            document.getElementById('quote-modal').classList.remove('hidden');
+        }
+
+        function closeQuoteModal() {
+            appState.showQuoteForm = false;
+            appState.selectedPhone = null;
+            document.getElementById('quote-modal').classList.add('hidden');
+        }
+
+        // Render Functions
+        function renderNewLaunches() {
+            const grid = document.getElementById('new-launches-grid');
+            grid.innerHTML = newLaunches.map(phone => `
+                <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover-lift group">
+                    <div class="relative bg-gradient-to-br from-gray-100 to-gray-200 p-8 h-64 flex items-center justify-center">
+                        <img src="${phone.image}" alt="${phone.name}" class="h-48 w-auto object-contain group-hover:scale-105 transition-transform duration-300" />
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-sm text-gray-500 font-medium">${phone.brand}</span>
+                            <div class="flex items-center">
+                                <div class="flex text-yellow-400 mr-1">
+                                    ${generateStars(phone.rating)}
+                                </div>
+                                <span class="text-sm text-gray-600">${phone.rating}</span>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-deep-blue mb-3">${phone.name}</h3>
+                        <ul class="text-sm text-gray-600 mb-4 space-y-1">
+                            ${phone.features.map(feature => `
+                                <li class="flex items-center">
+                                    <i class="fas fa-check text-emerald text-xs mr-2"></i>
+                                    <span>${feature}</span>
+                                </li>
+                            `).join('')}
+                        </ul>
+                      
+                        <div class="flex gap-3">
+                          <button class="flex-1 bg-electric-blue text-white py-3 rounded-full font-semibold hover:bg-blue-600 transition-colors">
+    Price <i class="fas fa-arrow-right ml-2"></i>
+</button>
+
+                            <button onclick="openQuoteModal(${JSON.stringify(phone).replace(/"/g, '&quot;')})" class="flex-1 bg-premium-gold text-deep-blue py-3 rounded-full font-semibold hover:bg-yellow-400 transition-colors">
+                                <i class="fas fa-phone mr-2"></i>Get Quote
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderRecommended() {
+            const grid = document.getElementById('recommended-grid');
+            grid.innerHTML = recommended.map(phone => `
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover-lift group relative">
+                    <div class="absolute top-3 right-3 z-10">
+                        <span class="bg-red-500 text-white px-2 py-1 text-xs font-bold rounded-full">${phone.discount}</span>
+                    </div>
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-6 h-48 flex items-center justify-center">
+                        <img src="${phone.image}" alt="${phone.name}" class="h-36 w-auto object-contain group-hover:scale-105 transition-transform duration-300" />
+                    </div>
+                    <div class="p-4">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs text-gray-500 font-medium">${phone.brand}</span>
+                            <div class="flex items-center">
+                                <div class="flex text-yellow-400 mr-1">
+                                    ${generateStars(phone.rating)}
+                                </div>
+                                <span class="text-xs text-gray-600">${phone.rating}</span>
+                            </div>
+                        </div>
+                        <h3 class="text-lg font-bold text-deep-blue mb-2">${phone.name}</h3>
+                        <p class="text-xs text-gray-500 mb-3">${phone.reviews} reviews</p>
+                        
+                        <div class="flex gap-2">
+                            <button onclick="openQuoteModal(${JSON.stringify(phone).replace(/"/g, '&quot;')})" class="flex-1 bg-gray-100 text-deep-blue py-2 rounded-full text-sm font-semibold hover:bg-gray-200 transition-colors">
+                                Get Quote
+                            </button>
+                           <a href="tel:+919937075803"
+   class="flex-1 bg-electric-blue text-white py-2 rounded-full text-sm font-semibold hover:bg-blue-600 transition-colors text-center block">
+    Call Now
+</a>
+
+                        </div>
+                    </div>
+                </div>
+                
+            `).join('');
+        }
+
+        // Event Listeners
+        document.addEventListener('DOMContentLoaded', function () {
+            // Render products
+            renderNewLaunches();
+            renderRecommended();
+
+            // Navigation scroll effect
+            window.addEventListener('scroll', function () {
+                const navbar = document.getElementById('navbar');
+                const navTitle = document.getElementById('nav-title');
+                const navLinks = document.querySelectorAll('.nav-link');
+                const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+
+                if (window.scrollY > 50) {
+                    if (!appState.scrolled) {
+                        appState.scrolled = true;
+                        navbar.classList.remove('bg-transparent');
+                        navbar.classList.add('bg-white/95', 'backdrop-blur-md', 'shadow-lg');
+                        navTitle.classList.remove('text-white');
+                        navTitle.classList.add('text-deep-blue');
+                        navLinks.forEach(link => {
+                            link.classList.remove('text-white');
+                            link.classList.add('text-gray-700');
+                        });
+                        mobileMenuBtn.classList.remove('text-white');
+                        mobileMenuBtn.classList.add('text-gray-700');
+                    }
+                } else {
+                    if (appState.scrolled) {
+                        appState.scrolled = false;
+                        navbar.classList.add('bg-transparent');
+                        navbar.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-lg');
+                        navTitle.classList.add('text-white');
+                        navTitle.classList.remove('text-deep-blue');
+                        navLinks.forEach(link => {
+                            link.classList.add('text-white');
+                            link.classList.remove('text-gray-700');
+                        });
+                        mobileMenuBtn.classList.add('text-white');
+                        mobileMenuBtn.classList.remove('text-gray-700');
+                    }
+                }
+            });
+
+            // Mobile menu toggle
+            document.getElementById('mobile-menu-btn').addEventListener('click', function () {
+                const mobileMenu = document.getElementById('mobile-menu');
+                appState.mobileMenuOpen = !appState.mobileMenuOpen;
+
+                if (appState.mobileMenuOpen) {
+                    mobileMenu.classList.remove('hidden');
+                } else {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+
+            // Quote modal events
+            document.getElementById('close-modal').addEventListener('click', closeQuoteModal);
+            document.getElementById('cancel-quote').addEventListener('click', closeQuoteModal);
+
+            // Quote form submission
+            document.getElementById('quote-form').addEventListener('submit', function (e) {
+                e.preventDefault();
+                alert('Quote request submitted successfully! We will contact you soon with the best price for your selected phone.');
+                closeQuoteModal();
+            });
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                    // Close mobile menu if open
+                    if (appState.mobileMenuOpen) {
+                        document.getElementById('mobile-menu').classList.add('hidden');
+                        appState.mobileMenuOpen = false;
+                    }
+                });
+            });
+
+            // Intersection Observer for fade-in animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function (entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-fade-in');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all sections and elements with fade-in class
+            document.querySelectorAll('section, .animate-fade-in').forEach(el => {
+                observer.observe(el);
+            });
+
+            // Close modal when clicking outside
+            document.getElementById('quote-modal').addEventListener('click', function (e) {
+                if (e.target === this) {
+                    closeQuoteModal();
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-slide-up');
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('.animate-slide-up, .animate-slide-right, .animate-fade-in').forEach(el => {
+                observer.observe(el);
+            });
+        });
+
+        // Add some interactive hover effects
+        document.querySelectorAll('.hover-scale').forEach(element => {
+            element.addEventListener('mouseenter', function () {
+                this.style.transform = 'scale(1.02)';
+            });
+
+            element.addEventListener('mouseleave', function () {
+                this.style.transform = 'scale(1)';
+            });
+        });
+
+
+        document.getElementById('quote-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const fullName = document.getElementById('full-name').value.trim();
+            const mobileNumber = document.getElementById('mobile-number').value.trim();
+            const emailAddress = document.getElementById('email-address').value.trim();
+            const phoneModel = document.getElementById('phone-model').value.trim();
+
+            if (!fullName || !mobileNumber || !emailAddress || !phoneModel) {
+                alert('Please fill in all the required fields.');
+                return;
+            }
+
+            let message = `Hi Mobinet,%0A%0AI would like to get a quote for the following:%0A`;
+            message += `📱 *Phone Model:* ${phoneModel}%0A`;
+            message += `👤 *Name:* ${fullName}%0A`;
+            message += `📞 *Mobile:* ${mobileNumber}%0A`;
+            message += `📧 *Email:* ${emailAddress}%0A%0A`;
+            message += `Please share the quote and more details.`;
+
+            const whatsappURL = `https://wa.me/919348148310?text=${message}`;
+
+            // Redirect to WhatsApp
+            window.open(whatsappURL, '_blank');
+        });
+
+        // Optional: Cancel button functionality
+        document.getElementById('cancel-quote').addEventListener('click', () => {
+            document.getElementById('quote-form').reset();
+        });
+    </script>
+</body>
+
+</html>
